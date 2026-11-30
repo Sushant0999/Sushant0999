@@ -32,14 +32,14 @@
 ```java
 public class Sushant {
 
-    private final String   name       = "Sushant Raj";
-    private final String   alias      = "VIKING09";
-    private final String   role       = "Java Backend Developer";
-    private final String   company    = "Netsmartz IT Solutions";
-    private final String   location   = "India";
-    private final int      experience = 3; // years, and counting
-    private final String[] focus      = {"Spring Boot", "Microservices", "System Design", "DSA", "MLOps (exploring)"};
-    private final String[] interests  = {"Cybersecurity", "CTFs", "History", "Psychology", "Political systems", "Gaming"};
+    private final String   name                   = "Sushant Raj";
+    private final String   alias                  = "VIKING09";
+    private final String   role                   = "Java Backend Developer";
+    private final String   company                = "Netsmartz IT Solutions";
+    private final String   location               = "India";
+    private final Map<String, Integer> experience = { "Years": 3, "Months": 10 }; // years, and counting
+    private final String[] focus                  = {"Spring Boot", "Microservices", "System Design", "DSA", "MLOps (exploring)"};
+    private final String[] interests              = {"Cybersecurity", "CTFs", "History", "Psychology", "Political systems", "Gaming"};
 
     public String motto() {
         return "Good software is built through clarity, discipline, and continuous learning.";
