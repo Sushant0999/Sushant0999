@@ -206,7 +206,7 @@ public class Sushant {
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/sushant-raj-09"><img src="https://img.shields.io/badge/Message%20me%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://linkedin.com/in/sushant0999"><img src="https://img.shields.io/badge/Message%20me%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://sushant0999.github.io/PortFolio_web/"><img src="https://img.shields.io/badge/Visit%20my%20Portfolio-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 </p>
 
