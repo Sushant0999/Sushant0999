@@ -134,11 +134,17 @@ public class Sushant {
     </td>
     <td width="33%" valign="top" align="center">
       <h3>🏗️ Blueprint</h3>
-      <p>Web app for learning system design through interactive practice.</p>
+      <p><a href="https://blu-prnt-nine.vercel.app">Web app for learning system design through interactive practice.</a></p>
     </td>
     <td width="33%" valign="top" align="center">
       <h3>🤖 Job Search Agent</h3>
       <p>Python agent that finds jobs and drafts cover letters with Ollama.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <h3>🎵 Aetheria Music</h3>
+      <p><a href="https://local-tunnel-server-music.onrender.com">Personal Cross Platform Music Player</a></p>
     </td>
   </tr>
 </table>
